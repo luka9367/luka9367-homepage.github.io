@@ -1,17 +1,23 @@
----
-layout: default
-title: "Page not found"
-permalink: /404.html
-description: "404 — page not found."
----
-
-<section class="hero reveal" style="min-height: 50vh; display:flex; flex-direction:column; justify-content:center;">
-  <div class="hero__greeting">Error 404</div>
-  <h1 class="hero__name">Not here.</h1>
-  <p class="hero__role">The page you're looking for doesn't exist or has moved.</p>
-  <p class="hero__tagline" style="font-size: 1rem; padding: 14px 0; max-width: 50ch;">
-    You can return to the <a href="{{ '/' | relative_url }}">home page</a>,
-    browse <a href="{{ '/#publications' | relative_url }}">publications</a>,
-    or check the <a href="{{ '/cv/' | relative_url }}">CV</a>.
-  </p>
-</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found · Jiaxu Fan</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a class="site-title" href="./">Jiaxu Fan's Homepage</a>
+    </div>
+  </header>
+  <main class="not-found">
+    <h1>Not here.</h1>
+    <p>The page you are looking for does not exist or has moved. Everything worth reading lives on the homepage.</p>
+    <a class="btn" href="./">Back to homepage</a>
+  </main>
+</body>
+</html>

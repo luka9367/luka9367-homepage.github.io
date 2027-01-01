@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiaxu Fan — Curriculum Vitae</title>
+<style>
+  @font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Manrope"; src: url("../fonts/manrope-400.woff2") format("woff2"); font-weight: 200 800; font-style: normal; }
+  @font-face { font-family: "JetBrains Mono"; src: url("../fonts/jetbrains-mono.woff2") format("woff2"); font-weight: 400 700; font-style: normal; }
+
+  :root {
+    --paper: #f4f1e8; --ink: #12110d; --soft: #4b4841; --muted: #6c675c;
+    --line: rgba(18,17,13,.17); --accent: #1e36f0;
+    --serif: "Instrument Serif", Georgia, serif;
+    --sans: "Manrope", -apple-system, "Segoe UI", sans-serif;
+    --mono: "JetBrains Mono", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: #dcd8cd; }
+  body { margin: 0; color: var(--ink); font-family: var(--sans); font-size: 8.5pt; line-height: 1.43; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: inherit; text-decoration: none; }
+  p { margin: 0; }
+  .sheet { width: 210mm; min-height: 297mm; margin: 16px auto; padding: 10mm 14mm 8mm; background: var(--paper); box-shadow: 0 10px 40px rgba(0,0,0,.14); }
+
+  .cv-top { display: grid; grid-template-columns: 1fr auto; align-items: start; gap: 16px; padding-bottom: 9px; border-bottom: 1px solid var(--ink); }
+  .cv-name { font-family: var(--serif); font-weight: 400; font-size: 37pt; line-height: .86; letter-spacing: -.02em; margin: 0; white-space: nowrap; }
+  .cv-name em { color: var(--accent); font-style: italic; }
+  .cv-cn { font-family: var(--sans); font-size: 9pt; color: var(--muted); letter-spacing: .22em; margin-left: 12px; font-weight: 500; vertical-align: .8em; }
+  .cv-role { margin-top: 7px; font-family: var(--mono); font-size: 6.1pt; letter-spacing: .11em; text-transform: uppercase; color: var(--soft); }
+  .cv-contact { padding-top: 3px; text-align: right; font-family: var(--mono); font-size: 6.4pt; line-height: 1.85; color: var(--soft); white-space: nowrap; }
+  .cv-contact a { border-bottom: 1px solid var(--line); }
+  .cv-contact .dot { color: var(--accent); }
+
+  .cv-section { display: grid; grid-template-columns: 84px minmax(0,1fr); gap: 12px; padding-top: 8px; }
+  .cv-label { font-family: var(--mono); font-size: 5.8pt; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); padding-top: 2px; line-height: 1.55; }
+  .cv-body { min-width: 0; }
+
+  .edu + .edu { margin-top: 5px; }
+  .row-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .row-title { font-size: 9.4pt; font-weight: 700; line-height: 1.34; letter-spacing: -.005em; }
+  .row-title span { font-weight: 500; color: var(--soft); }
+  .row-date { font-family: var(--mono); font-size: 6pt; letter-spacing: .025em; color: var(--muted); white-space: nowrap; }
+  .row-sub { font-size: 7.8pt; line-height: 1.43; color: var(--muted); margin-top: 1px; }
+  .row-sub strong { color: var(--soft); font-weight: 600; }
+
+  .item { position: relative; padding-left: 10px; }
+  .item + .item { margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--line); }
+  .item::before { content: ""; position: absolute; left: 0; top: 4.5px; width: 3.5px; height: 3.5px; border-radius: 50%; background: var(--accent); }
+  .item + .item::before { top: 9.5px; }
+  .item .row-head { margin-bottom: 1px; }
+  .item p { color: var(--soft); margin-top: 1px; }
+  .item p strong { color: var(--ink); font-weight: 600; }
+  .badge { display: inline-block; margin-left: 5px; padding: 1px 5px; border: 1px solid var(--accent); border-radius: 999px; font-family: var(--mono); font-size: 5pt; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); vertical-align: 1px; }
+
+  .pub { padding-left: 10px; position: relative; }
+  .pub + .pub { margin-top: 5px; padding-top: 5px; border-top: 1px solid var(--line); }
+  .pub::before { content: ""; position: absolute; left: 0; top: 5px; width: 3.5px; height: 3.5px; border-radius: 50%; background: var(--accent); }
+  .pub + .pub::before { top: 10px; }
+  .pub-title { font-family: var(--serif); font-size: 12.6pt; line-height: 1.13; letter-spacing: -.005em; margin-bottom: 2px; }
+  .pub-authors { font-size: 7.6pt; color: var(--soft); }
+  .pub-authors strong { color: var(--ink); font-weight: 700; }
+  .pub-venue { font-size: 7.6pt; color: var(--muted); margin-top: 1px; }
+  .pub-venue a { color: var(--accent); border-bottom: 1px solid rgba(30,54,240,.35); }
+
+  .skills { display: grid; grid-template-columns: 62px 1fr; gap: 2px 9px; font-size: 7.9pt; }
+  .skills dt { font-family: var(--mono); font-size: 5.6pt; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); padding-top: 2px; }
+  .skills dd { margin: 0; color: var(--soft); }
+  .skills dd strong { color: var(--ink); font-weight: 600; }
+
+  .honors { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 18px; font-size: 7.9pt; line-height: 1.42; color: var(--soft); }
+  .honors span { position: relative; padding-left: 9px; }
+  .honors span::before { content: ""; position: absolute; left: 0; top: 5.5px; width: 3px; height: 3px; border-radius: 50%; background: var(--accent); }
+
+  .cv-foot { display: flex; justify-content: space-between; margin-top: 8px; padding-top: 5px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 5.4pt; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+  .print-bar { width: 210mm; margin: 14px auto 0; display: flex; justify-content: flex-end; }
+  .print-bar button { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; padding: 10px 15px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: var(--paper); cursor: pointer; }
+
+  @page { size: A4; margin: 0; }
+  @media print {
+    html, body { background: #fff; }
+    .sheet { width: 210mm; min-height: 0; margin: 0; padding: 9mm 14mm 7mm; box-shadow: none; }
+    .print-bar { display: none; }
+  }
+  @media screen and (max-width: 850px) {
+    .sheet, .print-bar { width: 100%; margin: 0; }
+    .sheet { padding: 24px 20px; min-height: 0; }
+    .cv-top { grid-template-columns: 1fr; gap: 10px; }
+    .cv-contact { text-align: left; white-space: normal; }
+    .cv-section { grid-template-columns: 1fr; gap: 5px; padding-top: 14px; }
+    .print-bar { padding: 14px 20px 16px; }
+    .honors { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+  <div class="print-bar"><button type="button" onclick="window.print()">Print / Save as PDF</button></div>
+  <main class="sheet">
+    <header class="cv-top">
+      <div>
+        <h1 class="cv-name">Jiaxu <em>Fan</em><span class="cv-cn" lang="zh-CN">范嘉许</span></h1>
+        <p class="cv-role">AI Agents · Evaluation · Data Quality · AI Infrastructure</p>
+      </div>
+      <div class="cv-contact">
+        <a href="mailto:2041165290@qq.com">2041165290@qq.com</a><br>
+        <a href="https://github.com/luka9367">github.com/luka9367</a> <span class="dot">·</span> Shenzhen, China
+      </div>
+    </header>
+
+    <section class="cv-section">
+      <div class="cv-label">Education</div>
+      <div class="cv-body">
+        <div class="edu">
+          <div class="row-head">
+            <div class="row-title">The Chinese University of Hong Kong, Shenzhen <span>· M.Phil.</span></div>
+            <div class="row-date">2026 — 2028</div>
+          </div>
+          <div class="row-sub">Computer &amp; Information Engineering, School of Science and Engineering · Research: coded collective communication &amp; AI infrastructure</div>
+        </div>
+        <div class="edu">
+          <div class="row-head">
+            <div class="row-title">China University of Mining and Technology <span>· B.Sc.</span></div>
+            <div class="row-date">2022 — 2026</div>
+          </div>
+          <div class="row-sub">Mathematics &amp; Applied Mathematics · <strong>GPA 91.74 / 100</strong> · Analysis (97), Advanced Algebra (99), Mathematical Statistics (97), Real Analysis (97)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <div class="cv-label">Experience</div>
+      <div class="cv-body">
+        <div class="item">
+          <div class="row-head">
+            <div class="row-title">AI Agent Strategy Operations Intern <span>· TikTok ADSO</span><span class="badge">Incoming</span></div>
+            <div class="row-date">Jan — Jun 2027 · Shanghai</div>
+          </div>
+          <p>AI Data Service and Operations — Platform &amp; Automation. Focus: content-annotation agents, prompt and tool orchestration, A/B evaluation, RCA, reusable skill tooling.</p>
+        </div>
+        <div class="item">
+          <div class="row-head">
+            <div class="row-title">Research Intern · LLM Data &amp; Evaluation <span>· Shanghai AI Laboratory</span></div>
+            <div class="row-date">Apr — Jul 2026</div>
+          </div>
+          <p>Owned acceptance for Shusheng multimodal datasets (supply chain, finance): built task-level rubrics, a <strong>300+ case</strong> calibration benchmark, and an automated QA pipeline — raising accuracy from <strong>88% to 95%+</strong>, reviewer consistency <strong>+12%</strong>, and automating <strong>60%+</strong> of validation checks.</p>
+        </div>
+        <div class="item">
+          <div class="row-head">
+            <div class="row-title">AI Algorithm Intern <span>· China Mobile</span></div>
+            <div class="row-date">Jan — Feb 2026</div>
+          </div>
+          <p>Worked on 5G network optimization and analytics via Huawei wireless NMS; built <strong>500+</strong> customer profile models for FTTR marketing, lifting reach <strong>+20%</strong> and new subscriptions <strong>+15%</strong>.</p>
+        </div>
+        <div class="item">
+          <div class="row-head">
+            <div class="row-title">Summer Research Intern <span>· CUHK(SZ)</span></div>
+            <div class="row-date">Jul — Aug 2025</div>
+          </div>
+          <p>Designed and shipped <strong>LabCanvas</strong> on GLM-4-Flash and CogView-3-Flash: structured prompt engine, candidate selection, post-processing, and multi-layer evaluation. Received the <strong>CUHK(SZ) Academic Innovation Award</strong>.</p>
+        </div>
+        <div class="item">
+          <div class="row-head">
+            <div class="row-title">Information Technology Intern <span>· ICBC</span></div>
+            <div class="row-date">Jan — Mar 2025</div>
+          </div>
+          <p>Cleaned, classified, and visualized banking data with Python and Excel; delivered three reports on customer behavior, risk trends, and credit signals.</p>
+        </div>
+        <div class="item">
+          <div class="row-head">
+            <div class="row-title">Research Assistant · Numerical Optimization <span>· CUMT</span></div>
+            <div class="row-date">Feb — Aug 2024</div>
+          </div>
+          <p>Designed adaptive line-search directions and conjugate parameters for nonlinear complementarity problems; algorithm converged <strong>48.3% faster</strong> on benchmarks and co-authored the resulting journal paper.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <div class="cv-label">Selected<br>Projects</div>
+      <div class="cv-body">
+        <div class="item">
+          <div class="row-head">
+            <div class="row-title">Tool-Use Alignment for Small Models <span>· Independent Research</span></div>
+            <div class="row-date">LoRA · MiniCPM5-2B</div>
+          </div>
+          <p>Built a <strong>1,200-example</strong> dataset across six tool-calling failure modes with leakage-safe splits. LoRA on MiniCPM5-2B raised holdout argument accuracy from <strong>12% to 33%</strong> and reached parity with a Qwen3.5-4B baseline; also pretrained a 0.1B bilingual model.</p>
+        </div>
+        <div class="item">
+          <div class="row-head">
+            <div class="row-title">LabCanvas <span>· Academic Figure Generation Platform</span></div>
+            <div class="row-date">GLM-4-Flash · CogView-3-Flash</div>
+          </div>
+          <p>Full-stack platform: slot-based prompt engine (validation, defaults, conflict resolution), multi-candidate selection, post-processing, and evaluation via auto metrics, VLM judging, pairwise preference, and human review.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <div class="cv-label">Publications</div>
+      <div class="cv-body">
+        <div class="pub">
+          <div class="pub-title">Exact Completion Time of Linear Network Coding for Sum All-Reduce over a Bidirectional Ring</div>
+          <div class="pub-authors"><strong>Jiaxu Fan</strong></div>
+          <div class="pub-venue">Manuscript in preparation · Target: IEEE ISIT 2027 · Exact optimum; bandwidth and propagation converses; explicit {0, ±1} codes; rate N/(N−1)</div>
+        </div>
+        <div class="pub">
+          <div class="pub-title">An Inertial-type CG Projection Method with Restart for Pseudo-monotone Costs with Application to Traffic Assignment</div>
+          <div class="pub-authors">Pengjie Liu, Linhao Li, Hu Shao, Meixing Liu, <strong>Jiaxu Fan</strong></div>
+          <div class="pub-venue"><em>Networks and Spatial Economics</em> 25, 147–172 (2025) · Springer · JCR Q3 · <a href="https://doi.org/10.1007/s11067-024-09653-z">doi:10.1007/s11067-024-09653-z</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <div class="cv-label">Honors</div>
+      <div class="cv-body">
+        <div class="honors">
+          <span>Academic Innovation Award, CUHK(SZ) (2025)</span>
+          <span>Jiangsu Provincial Overseas Scholarship (2024)</span>
+          <span>Bronze Medal, Intl. University Physics Competition (2024)</span>
+          <span>National First Prize, May 1st Mathematical Modeling Contest</span>
+          <span>Outstanding Student &amp; First-Class Scholarship, CUMT</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <div class="cv-label">Skills</div>
+      <div class="cv-body">
+        <dl class="skills">
+          <dt>Languages</dt><dd><strong>Python</strong>, SQL, MATLAB, R, JavaScript (working), LaTeX</dd>
+          <dt>ML &amp; Data</dt><dd>PyTorch, Hugging Face, Label Studio, Label LLM, pandas, Matplotlib, Excel</dd>
+          <dt>Focus</dt><dd>LLM agents · tool calling · evaluation &amp; RCA · network coding · Chinese native, English IELTS 6.5</dd>
+        </dl>
+      </div>
+    </section>
+
+    <div class="cv-foot">
+      <span>Jiaxu Fan · 范嘉许</span>
+      <span>Updated January 2027</span>
+    </div>
+  </main>
+</body>
+</html>

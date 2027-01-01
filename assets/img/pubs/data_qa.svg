@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <marker id="arrowSlate2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#7d8fa3"/>
+    </marker>
+  </defs>
+  <rect width="420" height="250" fill="#f6f7f9"/>
+  <text x="22" y="28" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#6c7a89">LLM DATA QUALITY</text>
+  <text x="22" y="58" font-size="19" font-weight="700" fill="#2b3a4a">Acceptance at dataset scale</text>
+
+  <!-- pipeline -->
+  <rect x="22" y="84" width="108" height="56" rx="6" fill="#ffffff" stroke="#d7e0e9" stroke-width="1.2"/>
+  <rect x="152" y="84" width="118" height="56" rx="6" fill="#eaf6fb" stroke="#52adc8" stroke-width="1.3"/>
+  <rect x="292" y="84" width="106" height="56" rx="6" fill="#ffffff" stroke="#d7e0e9" stroke-width="1.2"/>
+  <line x1="132" y1="112" x2="146" y2="112" stroke="#7d8fa3" stroke-width="1.4" marker-end="url(#arrowSlate2)"/>
+  <line x1="272" y1="112" x2="286" y2="112" stroke="#7d8fa3" stroke-width="1.4" marker-end="url(#arrowSlate2)"/>
+  <text x="76" y="108" font-size="11" font-weight="600" text-anchor="middle" fill="#334e68">Task rubric</text>
+  <text x="76" y="123" font-size="9.5" text-anchor="middle" fill="#6c7a89">+ calibration set</text>
+  <text x="211" y="108" font-size="11" font-weight="600" text-anchor="middle" fill="#1f6d8c">Automated QA</text>
+  <text x="211" y="123" font-size="9.5" text-anchor="middle" fill="#1f6d8c">batch validation</text>
+  <text x="345" y="108" font-size="11" font-weight="600" text-anchor="middle" fill="#334e68">Human review</text>
+  <text x="345" y="123" font-size="9.5" text-anchor="middle" fill="#6c7a89">edge cases only</text>
+
+  <line x1="22" y1="164" x2="398" y2="164" stroke="#e2e7ed" stroke-width="1"/>
+  <text x="22" y="197" font-size="26" font-weight="700" fill="#1f3a5f">88→95%</text>
+  <text x="166" y="187" font-size="10.5" font-weight="600" fill="#2b7a9b">dataset accuracy after rollout</text>
+  <text x="166" y="202" font-size="10" fill="#6c7a89">+12% reviewer consistency · 60%+ checks automated</text>
+  <text x="22" y="226" font-size="9.2" fill="#8b97a5">300+ calibration cases · supply chain &amp; finance · Shusheng multimodal data</text>
+</svg>

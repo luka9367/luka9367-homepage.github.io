@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="420" height="250" fill="#f6f7f9"/>
+  <text x="22" y="28" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#6c7a89">TOOL-USE ALIGNMENT</text>
+  <text x="22" y="58" font-size="19" font-weight="700" fill="#2b3a4a">Learning when to call tools</text>
+
+  <!-- bars -->
+  <text x="38" y="103" font-size="10.5" font-weight="600" fill="#334e68" text-anchor="end">Base</text>
+  <rect x="52" y="89" width="280" height="18" rx="3" fill="#e6ecf2"/>
+  <rect x="52" y="89" width="33.6" height="18" rx="3" fill="#a9b9c9"/>
+  <text x="344" y="103" font-size="11.5" font-weight="700" fill="#334e68">12%</text>
+
+  <text x="38" y="143" font-size="10.5" font-weight="600" fill="#2b7a9b" text-anchor="end">+LoRA</text>
+  <rect x="52" y="129" width="280" height="18" rx="3" fill="#e6ecf2"/>
+  <rect x="52" y="129" width="92.4" height="18" rx="3" fill="#52adc8"/>
+  <text x="344" y="143" font-size="11.5" font-weight="700" fill="#2b7a9b">33%</text>
+
+  <text x="52" y="171" font-size="9.5" fill="#6c7a89">function-argument accuracy on the held-out test set</text>
+  <line x1="22" y1="186" x2="398" y2="186" stroke="#e2e7ed" stroke-width="1"/>
+
+  <text x="22" y="207" font-size="12" font-weight="700" fill="#2b3a4a">1,200 examples<tspan font-weight="400" fill="#6c7a89" font-size="10"> · 6 failure modes</tspan></text>
+  <text x="22" y="225" font-size="9.5" fill="#6c7a89">Single call · multi-step · bad parameters · unavailable tool · clarify · refuse</text>
+  <text x="22" y="241" font-size="8.8" fill="#8b97a5">MiniCPM5-2B · LoRA · leakage-safe template/entity splits</text>
+</svg>
